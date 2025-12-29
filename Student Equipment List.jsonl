@@ -1,0 +1,79 @@
+{"id": 1, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນສັ້ນ ", "Gender": "ຍິງ", "Size": "S", "Price": 150000, "Amount": 250, "Status": "Instock"}
+{"id": 2, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນສັ້ນ ", "Gender": "ຍິງ", "Size": "M", "Price": 150000, "Amount": 320, "Status": "Instock"}
+{"id": 3, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນສັ້ນ ", "Gender": "ຍິງ", "Size": "L", "Price": 150000, "Amount": 100, "Status": "Instock"}
+{"id": 4, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນສັ້ນ ", "Gender": "ຍິງ", "Size": "XL", "Price": 150000, "Amount": 208, "Status": "Instock"}
+{"id": 5, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນສັ້ນ ", "Gender": "ຍິງ", "Size": "2XL", "Price": 150000, "Amount": 108, "Status": "Instock"}
+{"id": 6, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນສັ້ນ ", "Gender": "ຍິງ", "Size": "3XL", "Price": 170000, "Amount": 96, "Status": "Instock"}
+{"id": 7, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຍິງ", "Size": "S", "Price": 170000, "Amount": 280, "Status": "Instock"}
+{"id": 8, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຍິງ", "Size": "M", "Price": 170000, "Amount": 400, "Status": "Instock"}
+{"id": 9, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຍິງ", "Size": "L", "Price": 170000, "Amount": 500, "Status": "Instock"}
+{"id": 10, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຍິງ", "Size": "XL", "Price": 170000, "Amount": 315, "Status": "Instock"}
+{"id": 11, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຍິງ", "Size": "2XL", "Price": 170000, "Amount": 112, "Status": "Instock"}
+{"id": 12, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຍິງ", "Size": "3XL", "Price": 170000, "Amount": 99, "Status": "Instock"}
+{"id": 13, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຊາຍ", "Size": "S", "Price": 210000, "Amount": 250, "Status": "Instock"}
+{"id": 14, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຊາຍ", "Size": "M", "Price": 210000, "Amount": 320, "Status": "Instock"}
+{"id": 15, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຊາຍ", "Size": "L", "Price": 210000, "Amount": 400, "Status": "Instock"}
+{"id": 16, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຊາຍ", "Size": "XL", "Price": 210000, "Amount": 208, "Status": "Instock"}
+{"id": 17, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຊາຍ", "Size": "2XL", "Price": 210000, "Amount": 108, "Status": "Instock"}
+{"id": 18, "Product Type": "ເສື້ອ", "Product": "ເສື້ອນັກສຶກສາແຂນຍາວ", "Gender": "ຊາຍ", "Size": "3XL", "Price": 210000, "Amount": 98, "Status": "Instock"}
+{"id": 19, "Product Type": "ສິ້ນ", "Product": "ສິ້ນນັກສຶກສາ", "Gender": "ຍິງ", "Size": null, "Price": 190000, "Amount": 500, "Status": "Instock"}
+{"id": 20, "Product Type": "ສິ້ນ", "Product": "ຜືນສິ້ນນັກສຶກສາ", "Gender": "ຍິງ", "Size": null, "Price": 110000, "Amount": 700, "Status": "Instock"}
+{"id": 21, "Product Type": "ສິ້ນ", "Product": "ຕີນສິ້ນນັກສຶກສາ", "Gender": "ຍິງ", "Size": null, "Price": 90000, "Amount": 1000, "Status": "Instock"}
+{"id": 22, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 28, "Price": 220000, "Amount": 96, "Status": "Instock"}
+{"id": 23, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 29, "Price": 220000, "Amount": 280, "Status": "Instock"}
+{"id": 24, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 30, "Price": 220000, "Amount": 400, "Status": "Instock"}
+{"id": 25, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 31, "Price": 220000, "Amount": 500, "Status": "Instock"}
+{"id": 26, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 32, "Price": 220000, "Amount": 315, "Status": "Instock"}
+{"id": 27, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 33, "Price": 250000, "Amount": 112, "Status": "Instock"}
+{"id": 28, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 34, "Price": 250000, "Amount": 99, "Status": "Instock"}
+{"id": 29, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 35, "Price": 250000, "Amount": 250, "Status": "Instock"}
+{"id": 30, "Product Type": "ໂສ້ງ", "Product": "ໂສ້ງນັກສຶກສາ", "Gender": "ຊາຍ", "Size": 36, "Price": 250000, "Amount": 320, "Status": "Instock"}
+{"id": 31, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິສະວະກໍາສາດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 200, "Status": "Instock"}
+{"id": 32, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະກະເສດສາດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 240, "Status": "Instock"}
+{"id": 33, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດສິ່ງແວດລ້ອມ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 160, "Status": "Instock"}
+{"id": 34, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດທໍາມະຊາດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 196, "Status": "Instock"}
+{"id": 35, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດປ່າໄມ້", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 180, "Status": "Instock"}
+{"id": 36, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະສະຖາປັດຕະຍະກໍາສາດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 150, "Status": "Instock"}
+{"id": 37, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະອັກສອນສາດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 300, "Status": "Instock"}
+{"id": 38, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະສຶກສາສາດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 450, "Status": "Instock"}
+{"id": 39, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະເສດຖະສາດ ແລະ ບໍລິຫານທຸລະກິດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 600, "Status": "Instock"}
+{"id": 40, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະນິຕິສາດ ແລະ ລັດຖະສາດ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 500, "Status": "Instock"}
+{"id": 41, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດສັງຄົມ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 190, "Status": "Instock"}
+{"id": 42, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະຊັບພະຍາກອນນໍ້າ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 100, "Status": "Instock"}
+{"id": 43, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດການກິລາ-ກາຍະກໍາ", "Gender": "ຍິງ", "Size": null, "Price": 85000, "Amount": 500, "Status": "Instock"}
+{"id": 44, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິສະວະກໍາສາດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 200, "Status": "Instock"}
+{"id": 45, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະກະເສດສາດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 180, "Status": "Instock"}
+{"id": 46, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດສິ່ງແວດລ້ອມ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 216, "Status": "Instock"}
+{"id": 47, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດທໍາມະຊາດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 160, "Status": "Instock"}
+{"id": 48, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດປ່າໄມ້", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 200, "Status": "Instock"}
+{"id": 49, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະສະຖາປັດຕະຍະກໍາສາດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 240, "Status": "Instock"}
+{"id": 50, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະອັກສອນສາດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 160, "Status": "Instock"}
+{"id": 51, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະສຶກສາສາດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 196, "Status": "Instock"}
+{"id": 52, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະເສດຖະສາດ ແລະ ບໍລິຫານທຸລະກິດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 180, "Status": "Instock"}
+{"id": 53, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະນິຕິສາດ ແລະ ລັດຖະສາດ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 150, "Status": "Instock"}
+{"id": 54, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດສັງຄົມ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 300, "Status": "Instock"}
+{"id": 55, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະຊັບພະຍາກອນນໍ້າ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 450, "Status": "Instock"}
+{"id": 56, "Product Type": "ກາຣະວັດ, ເນ້ກໄທ້", "Product": "ກາຣະວັດຄະນະວິທະຍາສາດການກິລາ-ກາຍະກໍາ", "Gender": "ຊາຍ", "Size": null, "Price": 85000, "Amount": 0, "Status": "Out of stock"}
+{"id": 57, "Product Type": "ສາຍແອວ", "Product": "ສາຍແອວມຊ", "Gender": "ຍິງ", "Size": null, "Price": 90000, "Amount": 232, "Status": "Instock"}
+{"id": 58, "Product Type": "ສາຍແອວ", "Product": "ສາຍແອວມຊ", "Gender": "ຊາຍ", "Size": null, "Price": 90000, "Amount": 403, "Status": "Instock"}
+{"id": 59, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 36, "Price": 230000, "Amount": 10, "Status": "Instock"}
+{"id": 60, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 37, "Price": 230000, "Amount": 120, "Status": "Instock"}
+{"id": 61, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 38, "Price": 230000, "Amount": 180, "Status": "Instock"}
+{"id": 62, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 39, "Price": 230000, "Amount": 320, "Status": "Instock"}
+{"id": 63, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 40, "Price": 230000, "Amount": 176, "Status": "Instock"}
+{"id": 64, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 41, "Price": 230000, "Amount": 96, "Status": "Instock"}
+{"id": 65, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 42, "Price": 230000, "Amount": 44, "Status": "Instock"}
+{"id": 66, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 43, "Price": 230000, "Amount": 0, "Status": "Out of stock"}
+{"id": 67, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຍິງ", "Size": 44, "Price": 230000, "Amount": 15, "Status": "Instock"}
+{"id": 68, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 38, "Price": 330000, "Amount": 0, "Status": "Out of stock"}
+{"id": 69, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 39, "Price": 330000, "Amount": 60, "Status": "Instock"}
+{"id": 70, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 40, "Price": 330000, "Amount": 180, "Status": "Instock"}
+{"id": 71, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 41, "Price": 330000, "Amount": 400, "Status": "Instock"}
+{"id": 72, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 42, "Price": 330000, "Amount": 56, "Status": "Instock"}
+{"id": 73, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 43, "Price": 330000, "Amount": 88, "Status": "Instock"}
+{"id": 74, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 44, "Price": 330000, "Amount": 132, "Status": "Instock"}
+{"id": 75, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 45, "Price": 330000, "Amount": 25, "Status": "Instock"}
+{"id": 76, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 46, "Price": 330000, "Amount": 70, "Status": "Instock"}
+{"id": 77, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 47, "Price": 330000, "Amount": 30, "Status": "Instock"}
+{"id": 78, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 48, "Price": 330000, "Amount": 0, "Status": "Out of stock"}
+{"id": 79, "Product Type": "ເກີບ", "Product": "ເກີບຄັດຊູ", "Gender": "ຊາຍ", "Size": 49, "Price": 330000, "Amount": 12, "Status": "Instock"}
